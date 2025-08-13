@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "123456",
+    "role": "admin",
+    "name": "管理员"
+  },
+  {
+    "id": 2,
+    "username": "user",
+    "password": "123",
+    "role": "user",
+    "name": "wyc",
+    "gender": "Male",
+    "address": "广州软件学院知行楼",
+    "birthday": "1990/01/01",
+    "region": "广东省广州市从化区"
+  },
+  {
+    "id": 3,
+    "username": "cyw",
+    "password": "123",
+    "role": "user",
+    "name": "cyw",
+    "gender": "Male",
+    "address": "广州软件学院橙萱居",
+    "birthday": "1990/01/01",
+    "region": "广东省广州市从化区"
+  }
+]

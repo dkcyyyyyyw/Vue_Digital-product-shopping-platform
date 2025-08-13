@@ -1,0 +1,32 @@
+[
+    {
+      "id": 1,
+      "name": "数码之家",
+      "logo": "/images/shop1.png",
+      "desc": "专注于高品质数码产品。"
+    },
+    {
+      "id": 2,
+      "name": "科技广场",
+      "logo": "/images/shop2.png",
+      "desc": "科技改变生活，服务每一位顾客。"
+    },
+    {
+      "id": 3,
+      "name": "腕上风尚",
+      "logo": "/images/shop3.png",
+      "desc": "智能手表专卖，时尚与科技的结合。"
+    },
+    {
+      "id": 4,
+      "name": "音悦空间",
+      "logo": "/images/shop4.png",
+      "desc": "耳机发烧友的乐园，享受极致音质。"
+    },
+    {
+      "id": 5,
+      "name": "影像世界",
+      "logo": "/images/shop5.png",
+      "desc": "相机专营，记录美好瞬间。"
+    }
+  ]
